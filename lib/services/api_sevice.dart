@@ -1,7 +1,8 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-import '../screens/HomeScreen/model/user_model.dart';
+import '../screens/home_screen/model/user_model.dart';
+
 
 class ApiService {
   static const String _url = 'https://jsonplaceholder.typicode.com/users';
